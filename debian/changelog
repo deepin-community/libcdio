@@ -1,3 +1,10 @@
+libcdio (2.1.0-4deepin1) unstable; urgency=medium
+
+  * fix: CVE-2024-36600 buffer overrun for Joliet filenames in ISO 9660
+    images with Joliet extensions (Closes: CVE-2024-36600).
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 21 May 2026 15:41:00 +0800
+
 libcdio (2.1.0-4) unstable; urgency=medium
 
   * Cherry-pick patches from upstream (Closes: #1020431).
